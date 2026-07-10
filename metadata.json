@@ -1,0 +1,6 @@
+{
+  "name": "노래친구 CO-PLAY",
+  "description": "실시간 내 위치 기준 가장 가까운 동네 코노 및 노래타운 노래친구 매칭 서비스",
+  "requestFramePermissions": ["geolocation", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
